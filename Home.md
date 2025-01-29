@@ -1,6 +1,5 @@
 Welcome to the comp.physics-spring-2025 wiki!
 '''python
-
 # Make a list of two lists. Add to the first ``sub" list the following words
 # 'One'
 # 'Two'
@@ -9,7 +8,6 @@ Welcome to the comp.physics-spring-2025 wiki!
 # 1
 # 2
 # 3
-
 list =[]
 list2 =[]
 list.append("one")
@@ -20,5 +18,4 @@ list2.append(1)
 list2.append(2)
 list2.append(3)
 print(list)
-
 '''
