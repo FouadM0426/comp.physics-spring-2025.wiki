@@ -26,4 +26,26 @@ else:
   print("man im slow at this")
 ```
 #plotting on python, along with creating functions
-Creating functions,
+Creating functions and plotting functions the importance of these functions it allows us to allow variables to continuously change without having to reset or hard code the variables back into the code.This also allows graphs to be created for any set variable we set, allowing us to change the domain and range of the graph and the sizing allowing many customizations.
+```python
+# Your code here
+import matplotlib.pylab as plt
+import numpy as np
+
+theta= np.linspace(0,2*math.pi,100)
+
+plt.figure()
+
+plt.subplot(3,1,1)
+plt.plot(theta, np.sin(theta),"bo", markersize= 4, alpha= .5)
+plt.subplot(3,1,2)
+plt.plot(theta, np.cos(theta), "k*");
+plt.subplot(3,1,3)
+plt.plot(theta, np.cos(theta), "k*");
+plt.plot(theta,np.sin(theta), "bo")
+![image](https://github.com/user-attachments/assets/7281e78a-a663-4e16-afbd-c560b997dee3)
+
+```
+
+
+ 
