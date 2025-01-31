@@ -43,6 +43,7 @@ plt.plot(theta, np.cos(theta), "k*");
 plt.subplot(3,1,3)
 plt.plot(theta, np.cos(theta), "k*");
 plt.plot(theta,np.sin(theta), "bo")![]
+
 ```
 #formatted printing
 This concept is the very foundations of python or in coding in general due to  we use this to help print out variables, and based off the variables we can begin to limit how precise the variables become.
