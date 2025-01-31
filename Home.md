@@ -43,8 +43,7 @@ plt.plot(theta, np.cos(theta), "k*");
 plt.subplot(3,1,3)
 plt.plot(theta, np.cos(theta), "k*");
 plt.plot(theta,np.sin(theta), "bo")
-![image](https://github.com/user-attachments/assets/7281e78a-a663-4e16-afbd-c560b997dee3)
-
+![download](https://github.com/user-attachments/assets/5dcb649f-634d-4f2b-93e3-0a71b5ae4d78)
 ```
 
 
