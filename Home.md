@@ -42,9 +42,41 @@ plt.subplot(3,1,2)
 plt.plot(theta, np.cos(theta), "k*");
 plt.subplot(3,1,3)
 plt.plot(theta, np.cos(theta), "k*");
-plt.plot(theta,np.sin(theta), "bo")
-![download](https://github.com/user-attachments/assets/5dcb649f-634d-4f2b-93e3-0a71b5ae4d78)
+plt.plot(theta,np.sin(theta), "bo")![]
 ```
+#formatted printing
+This concept is the very foundations of python or in coding in general due to  we use this to help print out variables, and based off the variables we can begin to limit how precise the variables become.
+examples
+```python
+myratio = 10/3
+print(f"{myratio:.2f}")
 
+print(f"my ratio = {myratio:.2f}")
 
- 
+# print pi to 5 decimal places
+print(f"pi is approximately equal to: {math.pi:.5f}")
+```
+#Lists 
+Lists are a simple function of my python used to combine variables may they be strings or numbers into one variable. These can be appended from empty or even overwritten as the function, if needed
+
+```python
+# Make a list of two lists. Add to the first ``sub" list the following words
+# 'One'
+# 'Two'
+# 'Three'
+#  and add to the second list
+# 1
+# 2
+# 3
+
+list =[]
+list2 =[]
+list.append("one")
+list.append("two")
+list.append("three")
+list.append(list2)
+list2.append(1)
+list2.append(2)
+list2.append(3)
+print(list)
+```
