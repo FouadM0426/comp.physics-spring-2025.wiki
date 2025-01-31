@@ -31,11 +31,8 @@ Creating functions and plotting functions the importance of these functions it a
 # Your code here
 import matplotlib.pylab as plt
 import numpy as np
-
 theta= np.linspace(0,2*math.pi,100)
-
 plt.figure()
-
 plt.subplot(3,1,1)
 plt.plot(theta, np.sin(theta),"bo", markersize= 4, alpha= .5)
 plt.subplot(3,1,2)
@@ -43,8 +40,20 @@ plt.plot(theta, np.cos(theta), "k*");
 plt.subplot(3,1,3)
 plt.plot(theta, np.cos(theta), "k*");
 plt.plot(theta,np.sin(theta), "bo")![]
-
+![image](https://github.com/user-attachments/assets/535ac7e6-03c9-4ff0-910c-6eb502e93045)
 ```
+
+```python
+import matplotlib.pyplot as plt
+y = height(time)
+plt.xlabel("Time(s)")
+plt.xlabel("height(m)")
+plt.title("position vs time")
+plt.plot(time,y)
+plt.show
+![image](https://github.com/user-attachments/assets/daedc498-1e8e-47ee-bb32-7f270e46fbea)
+```
+
 #formatted printing
 This concept is the very foundations of python or in coding in general due to  we use this to help print out variables, and based off the variables we can begin to limit how precise the variables become.
 examples
