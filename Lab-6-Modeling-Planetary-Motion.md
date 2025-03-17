@@ -1,7 +1,7 @@
 # Modeling Planetary Motion Lab
 * Goal
 The goal of this lab is to model planetary motion orbiting a star. In the code below we will start by using the model of the Earth orbiting the Sun, the code can be adjusted for any mass orbiting another.
-# Part 1 creating functions
+# Part 1 Creating functions
 *Initialize function
 The goal of this function will do the following to set all our initial condition arrays to zero by using np.zero
 ```python
