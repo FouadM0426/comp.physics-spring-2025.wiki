@@ -8,12 +8,7 @@ making a wave that is the sum of 3 cosine functions. We will then take Fourier t
 analyzing the number of sunspots versus time using a Fourier transform.
 
 determining the frequencies and harmonics that give different instruments their unique tone
--General physics recap
-frequency is the number of cycles or waves per second. Frequency is measured in units of Hertz = cycles/sec.
-
-period is the time needed to complete one cycle of the wave. Period is measure in units of sec.
-
-frequency and period are inversely related
+frequency is the number of cycles or waves per second. Period is the time needed to complete one cycle of the wave.
 -Part 1 
 We will be summing cosine functions (f(t)=Acos(ωt+ϕ)),  0<t<4  with 100 steps,:  ω=[π,2π,4π],A=[0.5,1,0.75],ϕ=[π/2,π,3π/2]
 ```python
