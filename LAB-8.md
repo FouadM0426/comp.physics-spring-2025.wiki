@@ -225,3 +225,4 @@ plt.show()
 
 
 In the end you can see how the power varies as we change the frequency of each note played in the piano and in the trumpet
+
